@@ -1,0 +1,40 @@
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner obj=new Scanner(System.in);
+        String a=obj.nextLine();
+        String b=obj.nextLine();
+        String c="";
+        int sp=0,l=0;
+        int i;
+        for(i=0;i<a.length();i++){
+            if(a.charAt(i)!=' '){
+                c+=a.charAt(i);
+            }
+            else{
+                  boolean broken = false;
+
+for (int j = 0; j < c.length(); j++) {
+    for (int k = 0; k < b.length(); k++) {
+        if (c.charAt(j) == b.charAt(k)) {
+            broken = true;
+            break;
+        }
+    }
+    if (broken) {
+        break;
+    }
+}
+
+if (!broken) {
+    l++;  // increment once if no broken letters found in word
+}
+
+c = "";
+                
+            }
+            
+        }
+        System.out.print(l);
+    }
+}
